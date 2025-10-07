@@ -1,0 +1,16 @@
+name = "field-report-hub"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = ".next"
+
+[build]
+command = "npm run build"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "field-reports-db"
+database_id = ""
+
+[env.preview.d1_databases]
+binding = "DB"
+database_name = "field-reports-db"
+database_id = ""
